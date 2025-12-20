@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF"
+    tools:context=".VerifyOtpActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/imgPhone"
+            android:layout_width="230dp"
+            android:layout_height="230dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/ic_phone_verify"
+            android:contentDescription="Phone verification image" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verify Your Account"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvEmailInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We sent a 4-digit verification code to your email."
+            android:textColor="#4A4A4A"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <!-- OTP BOX -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <EditText
+                android:id="@+id/etCode1"
+                style="@style/otpBox"
+                android:hint="•" />
+
+            <EditText
+                android:id="@+id/etCode2"
+                style="@style/otpBox"
+                android:hint="•" />
+
+            <EditText
+                android:id="@+id/etCode3"
+                style="@style/otpBox"
+                android:hint="•" />
+
+            <EditText
+                android:id="@+id/etCode4"
+                style="@style/otpBox"
+                android:hint="•" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVerifyCode"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/btn_blue_solid"
+            android:text="Verify"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="17sp"
+            android:elevation="2dp" />
+
+        <TextView
+            android:id="@+id/tvResend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Resend OTP in 1:30"
+            android:textColor="#1565C0"
+            android:textSize="13sp"
+            android:textStyle="italic"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
